@@ -87,6 +87,7 @@ A curated collection of papers on **Kernel Methods** and **Reproducing Kernel Hi
 | 2021 | [Kernel Methods in Machine Learning](https://arxiv.org/abs/2011.00883) | Hofmann, Schölkopf, Smola | Survey paper |
 | 2022 | [The Implicit Regularization of Ordinary Least Squares Ensembles](https://proceedings.mlr.press/v151/lejeune22a.html) | Lejeune et al. | Ensemble kernel methods |
 | 2023 | [Scaling Laws for Neural Language Models Through the Lens of the NTK](https://arxiv.org/abs/2305.16701) | Anagnostidis, Bachmann, Malach, Kaddour, Noci | NTK scaling analysis |
+| 2026 | [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://jmlr.org/papers/v27/23-0359.html) | Fang, Lu, Chen, Zhong, Ma | Smoothing parameter transfer for smoothing splines |
 
 ## 📖 Topics Covered
 
